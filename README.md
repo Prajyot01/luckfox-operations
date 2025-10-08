@@ -1,4 +1,4 @@
 # Test1
-my first repo
+my first Document Repo
 <br>
-Author-Prajyot N.
+Author - Prajyot N.
