@@ -1,4 +1,1 @@
-# Test1
-my first Document Repo.
-<br>
-Author - Prajyot N.
+Automate run app on boot on luckfox lyra ultra w and memory card partition 
